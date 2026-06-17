@@ -11,18 +11,7 @@ function Hero() {
         and creating impactful digital experiences.
       </p>
 
-      <button
-  className="hero-btn"
-  onClick={() =>
-    document
-      .getElementById("connect")
-      .scrollIntoView({
-        behavior: "smooth",
-      })
-  }
->
-  Let's Connect
-</button>
+      
     </section>
   );
 }

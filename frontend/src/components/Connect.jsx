@@ -21,7 +21,7 @@ function Connect() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/messages",
+        "https://portfolio-backend-ufj4.onrender.com/api/messages",
         {
           method: "POST",
           headers: {
